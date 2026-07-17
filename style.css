@@ -1,0 +1,46 @@
+body{
+margin:0;
+overflow:hidden;
+font-family:Georgia,serif;
+background:radial-gradient(circle at top,#203050,#05070f 70%);
+color:#f5e8b0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+.overlay{text-align:center;z-index:2}
+.intro,.sub{opacity:.85;font-style:italic}
+h1{font-size:56px;margin:10px 0;color:#f6d46b;text-shadow:0 0 18px gold;}
+.book{
+margin:30px auto;
+width:140px;height:180px;
+background:#5d3a1a;
+border-radius:6px;
+box-shadow:0 0 30px rgba(255,215,0,.45);
+display:flex;align-items:center;justify-content:center;
+animation:float 3s ease-in-out infinite;
+font-size:64px;
+}
+button{
+padding:14px 34px;
+font-size:20px;
+background:#d6b04b;
+border:none;border-radius:30px;
+cursor:pointer;
+}
+button:hover{transform:scale(1.05)}
+#particles{
+position:fixed;inset:0;
+background-image:radial-gradient(#f7d66a 1px,transparent 1px);
+background-size:70px 70px;
+opacity:.18;
+animation:drift 25s linear infinite;
+}
+@keyframes float{
+50%{transform:translateY(-12px)}
+}
+@keyframes drift{
+from{transform:translateY(0)}
+to{transform:translateY(-70px)}
+}
