@@ -1,188 +1,55 @@
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-overflow:hidden;
-height:100vh;
-background:#06080f;
-font-family:'Cormorant Garamond',serif;
-display:flex;
-justify-content:center;
-align-items:center;
-background-image:
-linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),
-url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1600");
-
-background-size:cover;
-background-position:center;
+body {
+    height: 100vh;
+    background: #0a0a0a url('assets/images/dark-background.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Cinzel', serif;
+    color: #fff;
 }
 
-.overlay{
-text-align:center;
+.book-container {
+    position: relative;
+    text-align: center;
 }
 
-.intro{
-
-font-size:34px;
-color:#f2d47a;
-margin-bottom:60px;
-animation:fade 3s ease;
-font-family:'Cinzel',serif;
-
+#magicBook {
+    width: 250px;
+    cursor: pointer;
+    transition: transform 0.5s, filter 0.5s;
 }
 
-.book img{
-
-width:240px;
-border-radius:10px;
-cursor:pointer;
-
-animation:float 3s ease-in-out infinite;
-filter:drop-shadow(0 0 30px rgba(255,215,0,.25));
-
-transition:.4s;
-
+#magicBook:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 20px gold);
 }
 
-.book img:hover{
-
-transform:scale(1.05);
-
-filter:drop-shadow(0 0 50px gold);
-
+.glow {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.3), transparent 70%);
+    filter: blur(25px);
+    animation: pulse 2s infinite alternate;
 }
 
-.touch{
-
-margin-top:25px;
-
-font-size:24px;
-
-color:white;
-
-opacity:.75;
-
-letter-spacing:3px;
-
+@keyframes pulse {
+    from { opacity: 0.3; }
+    to { opacity: 0.7; }
 }
 
-#particles{
-
-position:fixed;
-
-inset:0;
-
-background-image:
-
-radial-gradient(gold 1px,transparent 1px);
-
-background-size:70px 70px;
-
-opacity:.15;
-
-animation:move 30s linear infinite;
-
-}
-
-@keyframes move{
-
-from{transform:translateY(0)}
-
-to{transform:translateY(-120px)}
-
-}
-
-@keyframes float{
-
-50%{
-
-transform:translateY(-15px);
-
-}
-
-}
-
-@keyframes fade{
-
-from{
-
-opacity:0;
-
-}
-
-to{
-
-opacity:1;
-
-}
-.book-container{
-
-position:relative;
-
-display:inline-block;
-
-}
-
-#magicBook{
-
-width:270px;
-
-cursor:pointer;
-
-animation:float 4s ease-in-out infinite;
-
-transition:.8s;
-
-z-index:5;
-
-position:relative;
-
-}
-
-#magicBook:hover{
-
-transform:scale(1.05);
-
-}
-
-.glow{
-
-position:absolute;
-
-width:240px;
-
-height:240px;
-
-left:50%;
-
-top:50%;
-
-transform:translate(-50%,-50%);
-
-background:radial-gradient(circle,
-rgba(255,210,90,.45),
-transparent 70%);
-
-filter:blur(35px);
-
-animation:pulse 2.5s infinite;
-
-z-index:1;
-
-}
-
-@keyframes pulse{
-
-50%{
-
-opacity:.45;
-
-transform:translate(-50%,-50%) scale(1.2);
-
-}
-
-}
+.touch {
+    margin-top: 15px;
+    font-size: 1.2em;
+    opacity: 0.8;
 }
