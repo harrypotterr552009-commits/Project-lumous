@@ -118,5 +118,71 @@ to{
 opacity:1;
 
 }
+.book-container{
 
+position:relative;
+
+display:inline-block;
+
+}
+
+#magicBook{
+
+width:270px;
+
+cursor:pointer;
+
+animation:float 4s ease-in-out infinite;
+
+transition:.8s;
+
+z-index:5;
+
+position:relative;
+
+}
+
+#magicBook:hover{
+
+transform:scale(1.05);
+
+}
+
+.glow{
+
+position:absolute;
+
+width:240px;
+
+height:240px;
+
+left:50%;
+
+top:50%;
+
+transform:translate(-50%,-50%);
+
+background:radial-gradient(circle,
+rgba(255,210,90,.45),
+transparent 70%);
+
+filter:blur(35px);
+
+animation:pulse 2.5s infinite;
+
+z-index:1;
+
+}
+
+@keyframes pulse{
+
+50%{
+
+opacity:.45;
+
+transform:translate(-50%,-50%) scale(1.2);
+
+}
+
+}
 }
